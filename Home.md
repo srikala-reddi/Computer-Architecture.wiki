@@ -19,3 +19,5 @@ Placing data onto the stack is referred to as a **"push"** operation. This invol
 
 Removing data from the stack is referred to as a **"pop"** operation. This involves retrieving data from the memory location pointed to by the stack pointer and adjusting the stack pointer accordingly. Reads the data from the stack and increments the current stack pointer.
 
+![push](https://github.com/srikala-reddi/Computer-Architecture/assets/105665434/464d3dc5-8c6c-4603-94a3-6bc5ac61dc41)
+![pop drawio](https://github.com/srikala-reddi/Computer-Architecture/assets/105665434/3bbc7505-62ab-42fc-857e-f14ea3c8060d)
